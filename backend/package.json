@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "json-to-ppt-backend",
+  "license": "UNLICENSED",
+  "author": "Satyam Sawant",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.29.1",
+    "ajv": "^8.17.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "pptxgenjs": "^4.0.1"
+  }
+}
